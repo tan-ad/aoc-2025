@@ -11,3 +11,5 @@ for rotation in lines:
         count += 1
 
 print(count)
+
+print("wassup")
